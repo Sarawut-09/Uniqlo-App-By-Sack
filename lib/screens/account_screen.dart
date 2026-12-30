@@ -45,8 +45,7 @@ class AccountScreen extends StatelessWidget {
         title: const BrandLogo(boxSize: 28),
         content: const Text(
           'แอปพลิเคชันช้อปปิ้งเสื้อผ้าสไตล์มินิมอล (UNIQLO)\n\n'
-          'พัฒนาด้วย Flutter เพื่อประกอบการศึกษาวิชา Mobile App Development\n'
-          'ภาพถ่ายเสื้อผ้าประกอบจากคลังภาพฟรี Unsplash (Free License)',
+          'พัฒนาด้วย Flutter เพื่อประกอบการศึกษาวิชา Mobile App Development เท่านั้น (ไม่ใช่แอปทางการ)',
           style: TextStyle(fontSize: 13, height: 1.55),
         ),
         actions: [

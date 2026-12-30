@@ -50,17 +50,17 @@ void main() {
     final cart = CartProvider();
     await cart.loadCart();
 
-    final item = products.first; // ฿490
+    final item = products.first; // ฿390
     await cart.addToCart(product: item, color: item.colors.first, size: item.sizes.first);
     expect(cart.totalItemCount, 1);
-    expect(cart.subtotalPrice, 490);
+    expect(cart.subtotalPrice, item.price);
     expect(cart.shippingFee, 100); // ยังไม่ครบ 1,500 บาท
 
     final key = cart.items.first.uniqueKey;
-    await cart.updateQuantity(key, 4); // 490 * 4 = 1,960 บาท (ส่งฟรี)
+    await cart.updateQuantity(key, 4); // 390 * 4 = 1,560 บาท (ส่งฟรี)
     expect(cart.totalItemCount, 4);
     expect(cart.shippingFee, 0);
-    expect(cart.totalPrice, 1960);
+    expect(cart.totalPrice, item.price * 4);
 
     await cart.removeItem(key);
     expect(cart.isEmpty, isTrue);
