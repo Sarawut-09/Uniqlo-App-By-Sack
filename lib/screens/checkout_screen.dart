@@ -1,14 +1,439 @@
+import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:provider/provider.dart';
+import '../providers/cart_provider.dart';
+import '../theme/app_theme.dart';
+import '../widgets/status_views.dart';
 
-/// หน้าจอชั่วคราวสำหรับเฟส 1 (จะพัฒนาเต็มรูปแบบในเฟส 3)
-class CheckoutScreen extends StatelessWidget {
+/// หน้าชำระเงินแบบจำลอง (Mock Checkout Screen)
+/// ไม่มีการตัดเงินจริง ใช้สำหรับจำลองขั้นตอนสั่งซื้อครบวงจรในการบ้าน
+class CheckoutScreen extends StatefulWidget {
   const CheckoutScreen({super.key});
 
   @override
+  State<CheckoutScreen> createState() => _CheckoutScreenState();
+}
+
+class _CheckoutScreenState extends State<CheckoutScreen> {
+  final _formKey = GlobalKey<FormState>();
+  final _nameController = TextEditingController();
+  final _phoneController = TextEditingController();
+  final _addressController = TextEditingController();
+
+  String _selectedPaymentMethod = 'promptpay';
+  bool _isSubmitting = false;
+
+  static const List<Map<String, String>> _paymentMethods = [
+    {
+      'id': 'promptpay',
+      'title': 'พร้อมเพย์ QR (จำลอง)',
+      'subtitle': 'จำลองการสแกน QR Code ไม่มีค่าใช้จ่ายจริง',
+    },
+    {
+      'id': 'card',
+      'title': 'บัตรเครดิต / เดบิต (จำลอง)',
+      'subtitle': 'ไม่ต้องกรอกเลขบัตรจริง ระบบจะจำลองการอนุมัติทันที',
+    },
+    {
+      'id': 'cod',
+      'title': 'เก็บเงินปลายทาง (จำลอง)',
+      'subtitle': 'จำลองการสั่งซื้อแบบชำระเงินเมื่อได้รับสินค้า',
+    },
+  ];
+
+  @override
+  void dispose() {
+    _nameController.dispose();
+    _phoneController.dispose();
+    _addressController.dispose();
+    super.dispose();
+  }
+
+  /// กรอกข้อมูลตัวอย่างอัตโนมัติเพื่อความสะดวกในการทดสอบส่งงาน
+  void _fillSampleData() {
+    _nameController.text = 'สราวุธ นักศึกษา';
+    _phoneController.text = '0812345678';
+    _addressController.text = '99/1 ถนนสุขุมวิท เขตวัฒนา กรุงเทพฯ 10110';
+  }
+
+  Future<void> _submitMockOrder(CartProvider cart) async {
+    if (!_formKey.currentState!.validate()) return;
+
+    setState(() => _isSubmitting = true);
+    // หน่วงเวลาสั้นๆ เพื่อแสดงสถานะกำลังประมวลผลจำลอง
+    await Future<void>.delayed(const Duration(milliseconds: 650));
+
+    final paidTotal = cart.totalPrice;
+    final itemCount = cart.totalItemCount;
+    final recipient = _nameController.text.trim();
+    final orderNumber =
+        'SW-${DateTime.now().millisecondsSinceEpoch.toString().substring(7)}';
+
+    await cart.clearCart();
+    if (!mounted) return;
+    setState(() => _isSubmitting = false);
+
+    // แสดงหน้าต่างยืนยันคำสั่งซื้อสำเร็จ
+    await showDialog<void>(
+      context: context,
+      barrierDismissible: false,
+      builder: (dialogContext) => AlertDialog(
+        backgroundColor: AppTheme.white,
+        shape: const RoundedRectangleBorder(borderRadius: BorderRadius.zero),
+        content: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            const Icon(
+              Icons.check_circle_outline,
+              color: AppTheme.primaryRed,
+              size: 56,
+            ),
+            const SizedBox(height: 14),
+            const Text(
+              'สั่งซื้อสำเร็จ (จำลอง)',
+              style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700),
+            ),
+            const SizedBox(height: 8),
+            Text(
+              'หมายเลขคำสั่งซื้อ: $orderNumber',
+              style: const TextStyle(
+                fontSize: 13,
+                fontWeight: FontWeight.w600,
+                color: AppTheme.darkGray,
+              ),
+            ),
+            const SizedBox(height: 10),
+            Text(
+              'ผู้รับ: $recipient\nจำนวน $itemCount ชิ้น • ยอดรวม ${AppTheme.formatBaht(paidTotal)}',
+              textAlign: TextAlign.center,
+              style: const TextStyle(
+                fontSize: 13,
+                color: AppTheme.mutedGray,
+                height: 1.5,
+              ),
+            ),
+            const SizedBox(height: 10),
+            const Text(
+              'หมายเหตุ: รายการนี้เป็นการจำลองเท่านั้น ไม่มีการตัดเงินจริง',
+              textAlign: TextAlign.center,
+              style: TextStyle(fontSize: 11, color: AppTheme.primaryRed),
+            ),
+          ],
+        ),
+        actions: [
+          SizedBox(
+            width: double.infinity,
+            child: ElevatedButton(
+              onPressed: () {
+                Navigator.pop(dialogContext);
+                context.go('/');
+              },
+              child: const Text('กลับสู่หน้าแรก'),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  @override
   Widget build(BuildContext context) {
+    final cart = context.watch<CartProvider>();
+
+    if (cart.isEmpty && !_isSubmitting) {
+      return Scaffold(
+        appBar: AppBar(title: const Text('ชำระเงิน (จำลอง)')),
+        body: EmptyStateView(
+          icon: Icons.shopping_bag_outlined,
+          title: 'ไม่มีสินค้าสำหรับชำระเงิน',
+          subtitle: 'กรุณาเพิ่มสินค้าลงตะกร้าก่อนดำเนินการชำระเงิน',
+          actionLabel: 'กลับหน้าแรก',
+          onAction: () => context.go('/'),
+        ),
+      );
+    }
+
     return Scaffold(
-      appBar: AppBar(title: const Text('ชำระเงิน')),
-      body: const Center(child: Text('กำลังพัฒนาหน้าชำระเงินจำลอง...')),
+      appBar: AppBar(title: const Text('ชำระเงิน (จำลอง)')),
+      body: Form(
+        key: _formKey,
+        child: ListView(
+          padding: const EdgeInsets.all(16),
+          children: [
+            // แถบแจ้งเตือนโหมดจำลองอย่างชัดเจน
+            Container(
+              padding: const EdgeInsets.all(12),
+              decoration: BoxDecoration(
+                color: AppTheme.surfaceGray,
+                border: Border.all(color: AppTheme.primaryRed),
+              ),
+              child: const Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Icon(Icons.info_outline, size: 18, color: AppTheme.primaryRed),
+                  SizedBox(width: 8),
+                  Expanded(
+                    child: Text(
+                      'โหมดชำระเงินจำลอง: ระบบนี้ใช้เพื่อการศึกษา ไม่มีการตัดเงินจริงและไม่บันทึกข้อมูลทางการเงิน',
+                      style: TextStyle(
+                        fontSize: 12,
+                        color: AppTheme.black,
+                        height: 1.45,
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 20),
+
+            // 1. ข้อมูลการจัดส่ง
+            Row(
+              children: [
+                const Expanded(
+                  child: Text(
+                    '1. ข้อมูลที่อยู่จัดส่ง',
+                    style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+                  ),
+                ),
+                TextButton(
+                  onPressed: _fillSampleData,
+                  child: const Text(
+                    'กรอกข้อมูลตัวอย่าง',
+                    style: TextStyle(color: AppTheme.primaryRed, fontSize: 12),
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: 8),
+            TextFormField(
+              controller: _nameController,
+              decoration: const InputDecoration(
+                labelText: 'ชื่อ-นามสกุลผู้รับ',
+                hintText: 'เช่น สมชาย ใจดี',
+              ),
+              validator: (v) {
+                if (v == null || v.trim().isEmpty) {
+                  return 'กรุณากรอกชื่อ-นามสกุลผู้รับ';
+                }
+                return null;
+              },
+            ),
+            const SizedBox(height: 12),
+            TextFormField(
+              controller: _phoneController,
+              keyboardType: TextInputType.phone,
+              decoration: const InputDecoration(
+                labelText: 'เบอร์โทรศัพท์',
+                hintText: 'เช่น 0812345678',
+              ),
+              validator: (v) {
+                final cleaned = (v ?? '').replaceAll(RegExp(r'\D'), '');
+                if (cleaned.length < 9) {
+                  return 'กรุณากรอกเบอร์โทรศัพท์อย่างน้อย 9 หลัก';
+                }
+                return null;
+              },
+            ),
+            const SizedBox(height: 12),
+            TextFormField(
+              controller: _addressController,
+              maxLines: 3,
+              decoration: const InputDecoration(
+                labelText: 'ที่อยู่จัดส่ง',
+                hintText: 'บ้านเลขที่ ถนน แขวง/ตำบล เขต/อำเภอ จังหวัด รหัสไปรษณีย์',
+              ),
+              validator: (v) {
+                if (v == null || v.trim().length < 8) {
+                  return 'กรุณากรอกที่อยู่จัดส่งให้ครบถ้วน';
+                }
+                return null;
+              },
+            ),
+
+            const SizedBox(height: 24),
+            const Divider(),
+            const SizedBox(height: 20),
+
+            // 2. วิธีชำระเงินจำลอง
+            const Text(
+              '2. เลือกวิธีชำระเงิน (จำลอง)',
+              style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+            ),
+            const SizedBox(height: 12),
+            ..._paymentMethods.map((method) {
+              final isSelected = _selectedPaymentMethod == method['id'];
+              return Padding(
+                padding: const EdgeInsets.only(bottom: 10),
+                child: InkWell(
+                  onTap: () => setState(
+                    () => _selectedPaymentMethod = method['id']!,
+                  ),
+                  child: Container(
+                    padding: const EdgeInsets.all(14),
+                    decoration: BoxDecoration(
+                      color: AppTheme.white,
+                      border: Border.all(
+                        color:
+                            isSelected ? AppTheme.black : AppTheme.borderGray,
+                        width: isSelected ? 1.5 : 1,
+                      ),
+                    ),
+                    child: Row(
+                      children: [
+                        Icon(
+                          isSelected
+                              ? Icons.radio_button_checked
+                              : Icons.radio_button_off,
+                          size: 20,
+                          color:
+                              isSelected ? AppTheme.primaryRed : AppTheme.mutedGray,
+                        ),
+                        const SizedBox(width: 12),
+                        Expanded(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                method['title']!,
+                                style: const TextStyle(
+                                  fontSize: 14,
+                                  fontWeight: FontWeight.w600,
+                                ),
+                              ),
+                              const SizedBox(height: 2),
+                              Text(
+                                method['subtitle']!,
+                                style: const TextStyle(
+                                  fontSize: 12,
+                                  color: AppTheme.mutedGray,
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              );
+            }),
+
+            const SizedBox(height: 20),
+            const Divider(),
+            const SizedBox(height: 20),
+
+            // 3. สรุปรายการสั่งซื้อ
+            const Text(
+              '3. สรุปรายการสั่งซื้อ',
+              style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+            ),
+            const SizedBox(height: 12),
+            ...cart.items.map(
+              (item) => Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: Row(
+                  children: [
+                    Expanded(
+                      child: Text(
+                        '${item.productName} (${item.colorName}/${item.size}) x${item.quantity}',
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          fontSize: 13,
+                          color: AppTheme.darkGray,
+                        ),
+                      ),
+                    ),
+                    const SizedBox(width: 12),
+                    Text(
+                      AppTheme.formatBaht(item.subtotal),
+                      style: const TextStyle(
+                        fontSize: 13,
+                        fontWeight: FontWeight.w600,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+            const SizedBox(height: 8),
+            const Divider(),
+            const SizedBox(height: 10),
+            Row(
+              children: [
+                const Expanded(
+                  child: Text(
+                    'ค่าจัดส่ง',
+                    style: TextStyle(fontSize: 13, color: AppTheme.darkGray),
+                  ),
+                ),
+                Text(
+                  cart.shippingFee == 0
+                      ? 'ฟรี'
+                      : AppTheme.formatBaht(cart.shippingFee),
+                  style: TextStyle(
+                    fontSize: 13,
+                    fontWeight: FontWeight.w600,
+                    color: cart.shippingFee == 0
+                        ? AppTheme.primaryRed
+                        : AppTheme.black,
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: 8),
+            Row(
+              children: [
+                const Expanded(
+                  child: Text(
+                    'ยอดชำระสุทธิ',
+                    style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
+                  ),
+                ),
+                Text(
+                  AppTheme.formatBaht(cart.totalPrice),
+                  style: const TextStyle(
+                    fontSize: 19,
+                    fontWeight: FontWeight.w800,
+                    color: AppTheme.black,
+                  ),
+                ),
+              ],
+            ),
+            const SizedBox(height: 28),
+          ],
+        ),
+      ),
+      bottomNavigationBar: Container(
+        decoration: const BoxDecoration(
+          color: AppTheme.white,
+          border: Border(top: BorderSide(color: AppTheme.borderGray)),
+        ),
+        padding: const EdgeInsets.fromLTRB(16, 12, 16, 16),
+        child: SafeArea(
+          top: false,
+          child: ElevatedButton(
+            style: ElevatedButton.styleFrom(
+              backgroundColor: AppTheme.primaryRed,
+              foregroundColor: AppTheme.white,
+            ),
+            onPressed: _isSubmitting ? null : () => _submitMockOrder(cart),
+            child: _isSubmitting
+                ? const SizedBox(
+                    width: 20,
+                    height: 20,
+                    child: CircularProgressIndicator(
+                      strokeWidth: 2,
+                      color: AppTheme.white,
+                    ),
+                  )
+                : Text(
+                    'ยืนยันคำสั่งซื้อ (${AppTheme.formatBaht(cart.totalPrice)})',
+                  ),
+          ),
+        ),
+      ),
     );
   }
 }
