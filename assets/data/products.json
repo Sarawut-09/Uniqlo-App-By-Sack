@@ -1,0 +1,668 @@
+[
+  {
+    "id": "W001",
+    "name": "เสื้อยืดคอตตอน AIRism ทรงหลวม",
+    "category": "ผู้หญิง",
+    "price": 490,
+    "description": "เสื้อยืดทรงหลวมใส่สบาย เนื้อผ้า AIRism ด้านในให้สัมผัสนุ่มลื่น เย็นสบาย ระบายอากาศได้ดี เหมาะกับอากาศเมืองไทย",
+    "material": "คอตตอน 53%, โพลีเอสเตอร์ 30%, ไนลอน 17%",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "ขาว",
+        "hex": "#F8F8F6",
+        "image": "assets/images/w001_c1.png"
+      },
+      {
+        "name": "ดำ",
+        "hex": "#1E1E1E",
+        "image": "assets/images/w001_c2.png"
+      },
+      {
+        "name": "เบจ",
+        "hex": "#D6C7B2",
+        "image": "assets/images/w001_c3.png"
+      }
+    ],
+    "isFeatured": true,
+    "isPlaceholder": true
+  },
+  {
+    "id": "W002",
+    "name": "เสื้อเชิ้ตผ้าลินินแขนยาวพรีเมียม",
+    "category": "ผู้หญิง",
+    "price": 990,
+    "description": "ผลิตจากผ้าลินินธรรมชาติ 100% ระบายความร้อนดีเยี่ยม ให้ลุคมินิมอลเรียบหรู สวมใส่ได้ทั้งทำงานและวันหยุด",
+    "material": "ลินิน 100%",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "ขาว",
+        "hex": "#F5F2EB",
+        "image": "assets/images/w002_c1.png"
+      },
+      {
+        "name": "ฟ้าอ่อน",
+        "hex": "#B9D2E6",
+        "image": "assets/images/w002_c2.png"
+      },
+      {
+        "name": "เขียวมะกอก",
+        "hex": "#6B7A5A",
+        "image": "assets/images/w002_c3.png"
+      }
+    ],
+    "isFeatured": false,
+    "isPlaceholder": true
+  },
+  {
+    "id": "W003",
+    "name": "เสื้อคาร์ดิแกนถักกันยูวี",
+    "category": "ผู้หญิง",
+    "price": 790,
+    "description": "คาร์ดิแกนคอกลมผ้านุ่มบางเบา พร้อมคุณสมบัติป้องกันรังสียูวี UPF50+ พกพาสะดวก ซักเครื่องได้ง่าย",
+    "material": "คอตตอน 60%, เรยอน 40%",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "กรมท่า",
+        "hex": "#1F2B44",
+        "image": "assets/images/w003_c1.png"
+      },
+      {
+        "name": "แดง",
+        "hex": "#8C2434",
+        "image": "assets/images/w003_c2.png"
+      },
+      {
+        "name": "เทา",
+        "hex": "#C5C7C9",
+        "image": "assets/images/w003_c3.png"
+      }
+    ],
+    "isFeatured": false,
+    "isPlaceholder": true
+  },
+  {
+    "id": "W004",
+    "name": "กางเกงขายาวทรงกว้างจับจีบ",
+    "category": "ผู้หญิง",
+    "price": 1290,
+    "description": "กางเกงขายาวเอวสูงจับจีบหน้า ทรงกว้างทิ้งตัวสวย ยืดหยุ่น 2 ทิศทาง เคลื่อนไหวคล่องตัวตลอดวัน",
+    "material": "โพลีเอสเตอร์ 67%, เรยอน 29%, สแปนเด็กซ์ 4%",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "ดำ",
+        "hex": "#1C1C1C",
+        "image": "assets/images/w004_c1.png"
+      },
+      {
+        "name": "เบจ",
+        "hex": "#CBB99F",
+        "image": "assets/images/w004_c2.png"
+      },
+      {
+        "name": "เทา",
+        "hex": "#4F5256",
+        "image": "assets/images/w004_c3.png"
+      }
+    ],
+    "isFeatured": true,
+    "isPlaceholder": true
+  },
+  {
+    "id": "W005",
+    "name": "ชุดเดรสผ้าฝ้ายแขนกุดทรงเอ",
+    "category": "ผู้หญิง",
+    "price": 1490,
+    "description": "ชุดเดรสยาวทรงเอพริ้วสวย พร้อมกระเป๋าข้างใช้งานได้จริง ผ้าฝ้ายเนื้อละเอียดใส่สบายไม่ร้อน",
+    "material": "คอตตอน 100%",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L"
+    ],
+    "colors": [
+      {
+        "name": "เขียวมะกอก",
+        "hex": "#5E6B52",
+        "image": "assets/images/w005_c1.png"
+      },
+      {
+        "name": "ดำ",
+        "hex": "#1A1A1A",
+        "image": "assets/images/w005_c2.png"
+      },
+      {
+        "name": "กรมท่า",
+        "hex": "#22304A",
+        "image": "assets/images/w005_c3.png"
+      }
+    ],
+    "isFeatured": false,
+    "isPlaceholder": true
+  },
+  {
+    "id": "M001",
+    "name": "เสื้อยืดคอกลม Supima Cotton",
+    "category": "ผู้ชาย",
+    "price": 390,
+    "description": "เสื้อยืดเบสิกที่ต้องมีติดตู้ ผลิตจากผ้าฝ้าย Supima คุณภาพสูง เนื้อเนียนนุ่ม คงรูปสวยหลังซัก",
+    "material": "คอตตอน Supima 100%",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "ขาว",
+        "hex": "#F7F7F7",
+        "image": "assets/images/m001_c1.png"
+      },
+      {
+        "name": "ดำ",
+        "hex": "#1B1B1B",
+        "image": "assets/images/m001_c2.png"
+      },
+      {
+        "name": "กรมท่า",
+        "hex": "#1D2940",
+        "image": "assets/images/m001_c3.png"
+      }
+    ],
+    "isFeatured": true,
+    "isPlaceholder": true
+  },
+  {
+    "id": "M002",
+    "name": "เสื้อเชิ้ต Oxford ทรงมาตรฐาน",
+    "category": "ผู้ชาย",
+    "price": 990,
+    "description": "เสื้อเชิ้ตผ้าออกซ์ฟอร์ดเนื้อแน่นนุ่ม ดีไซน์คลาสสิก ใส่เดี่ยวหรือใส่คลุมเป็นเสื้อตัวนอกก็ดูดี",
+    "material": "คอตตอน 100%",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "ขาว",
+        "hex": "#F6F6F4",
+        "image": "assets/images/m002_c1.png"
+      },
+      {
+        "name": "ฟ้าอ่อน",
+        "hex": "#A8C7E2",
+        "image": "assets/images/m002_c2.png"
+      },
+      {
+        "name": "เทา",
+        "hex": "#9EA3A8",
+        "image": "assets/images/m002_c3.png"
+      }
+    ],
+    "isFeatured": false,
+    "isPlaceholder": true
+  },
+  {
+    "id": "M003",
+    "name": "เสื้อฮู้ดผ้าสเวตแขนยาว",
+    "category": "ผู้ชาย",
+    "price": 1290,
+    "description": "เสื้อสเวตมีฮู้ดทรงสวย ฮู้ดอยู่ทรงไม่ย้วย ด้านในผ้านุ่มอบอุ่น เหมาะสำหรับใส่ห้องแอร์หรือเดินทาง",
+    "material": "คอตตอน 86%, โพลีเอสเตอร์ 14%",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "เทา",
+        "hex": "#8C9095",
+        "image": "assets/images/m003_c1.png"
+      },
+      {
+        "name": "ดำ",
+        "hex": "#1C1C1E",
+        "image": "assets/images/m003_c2.png"
+      },
+      {
+        "name": "เขียวมะกอก",
+        "hex": "#53604B",
+        "image": "assets/images/m003_c3.png"
+      }
+    ],
+    "isFeatured": false,
+    "isPlaceholder": true
+  },
+  {
+    "id": "M004",
+    "name": "กางเกงชิโน่ทรงสลิมยืดหยุ่น",
+    "category": "ผู้ชาย",
+    "price": 1290,
+    "description": "กางเกงชิโน่ทรงเข้ารูปพอดีตัว เนื้อผ้ายืดหยุ่นสูง ลุกนั่งสบาย ใส่ได้ทั้งวันทำงานและวันสบายๆ",
+    "material": "คอตตอน 97%, สแปนเด็กซ์ 3%",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "เบจ",
+        "hex": "#C7B08E",
+        "image": "assets/images/m004_c1.png"
+      },
+      {
+        "name": "กรมท่า",
+        "hex": "#1E2B42",
+        "image": "assets/images/m004_c2.png"
+      },
+      {
+        "name": "เขียวมะกอก",
+        "hex": "#5A634C",
+        "image": "assets/images/m004_c3.png"
+      }
+    ],
+    "isFeatured": false,
+    "isPlaceholder": true
+  },
+  {
+    "id": "M005",
+    "name": "เสื้อแจ็คเก็ตพาร์ก้ากันลมน้ำหนักเบา",
+    "category": "ผู้ชาย",
+    "price": 1490,
+    "description": "แจ็คเก็ตน้ำหนักเบาพับเก็บได้ เคลือบสารสะท้อนน้ำ กันลมและละอองฝนได้ เหมาะกับทุกกิจกรรมกลางแจ้ง",
+    "material": "โพลีเอสเตอร์ 100% (เคลือบสะท้อนน้ำ)",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "colors": [
+      {
+        "name": "ดำ",
+        "hex": "#1E1E1E",
+        "image": "assets/images/m005_c1.png"
+      },
+      {
+        "name": "เทา",
+        "hex": "#BFC4C8",
+        "image": "assets/images/m005_c2.png"
+      },
+      {
+        "name": "แดง",
+        "hex": "#C8232C",
+        "image": "assets/images/m005_c3.png"
+      }
+    ],
+    "isFeatured": true,
+    "isPlaceholder": true
+  },
+  {
+    "id": "K001",
+    "name": "เสื้อยืด DRY-EX ระบายอากาศเด็ก",
+    "category": "เด็ก",
+    "price": 290,
+    "description": "เสื้อยืดแห้งไวเป็นพิเศษสำหรับเด็ก ระบายเหงื่อรวดเร็ว ไม่อับชื้น เหมาะกับการวิ่งเล่นและออกกำลังกาย",
+    "material": "โพลีเอสเตอร์ 100% (DRY-EX)",
+    "sizes": [
+      "110",
+      "120",
+      "130",
+      "140",
+      "150"
+    ],
+    "colors": [
+      {
+        "name": "ขาว",
+        "hex": "#F7F7F7",
+        "image": "assets/images/k001_c1.png"
+      },
+      {
+        "name": "ฟ้าอ่อน",
+        "hex": "#3B82B8",
+        "image": "assets/images/k001_c2.png"
+      },
+      {
+        "name": "แดง",
+        "hex": "#D42A34",
+        "image": "assets/images/k001_c3.png"
+      }
+    ],
+    "isFeatured": true,
+    "isPlaceholder": true
+  },
+  {
+    "id": "K002",
+    "name": "เสื้อฮู้ดผ้าฝ้ายแขนยาวเด็ก",
+    "category": "เด็ก",
+    "price": 590,
+    "description": "เสื้อฮู้ดผ้านุ่มสำหรับเด็ก ไม่มีเชือกที่คอเพื่อความปลอดภัย สวมใส่ง่าย อบอุ่นพอดี",
+    "material": "คอตตอน 80%, โพลีเอสเตอร์ 20%",
+    "sizes": [
+      "110",
+      "120",
+      "130",
+      "140",
+      "150"
+    ],
+    "colors": [
+      {
+        "name": "เทา",
+        "hex": "#9DA1A6",
+        "image": "assets/images/k002_c1.png"
+      },
+      {
+        "name": "กรมท่า",
+        "hex": "#23334F",
+        "image": "assets/images/k002_c2.png"
+      },
+      {
+        "name": "เหลือง",
+        "hex": "#D9A438",
+        "image": "assets/images/k002_c3.png"
+      }
+    ],
+    "isFeatured": false,
+    "isPlaceholder": true
+  },
+  {
+    "id": "K003",
+    "name": "เสื้อเชิ้ตแฟลนเนลผ้านุ่มเด็ก",
+    "category": "เด็ก",
+    "price": 490,
+    "description": "เสื้อเชิ้ตผ้าแฟลนเนลคอตตอน 100% ปัดขนเบาๆ ให้สัมผัสนุ่มสบาย ไม่ระคายเคืองผิวเด็ก",
+    "material": "คอตตอน 100%",
+    "sizes": [
+      "110",
+      "120",
+      "130",
+      "140"
+    ],
+    "colors": [
+      {
+        "name": "เขียวมะกอก",
+        "hex": "#5F6F54",
+        "image": "assets/images/k003_c1.png"
+      },
+      {
+        "name": "กรมท่า",
+        "hex": "#24334C",
+        "image": "assets/images/k003_c2.png"
+      },
+      {
+        "name": "แดง",
+        "hex": "#B8323A",
+        "image": "assets/images/k003_c3.png"
+      }
+    ],
+    "isFeatured": false,
+    "isPlaceholder": true
+  },
+  {
+    "id": "K004",
+    "name": "กางเกงจ็อกเกอร์เอวยางยืดเด็ก",
+    "category": "เด็ก",
+    "price": 490,
+    "description": "กางเกงเอวยางยืดสวมใส่ง่าย มีแถบปรับขนาดเอวด้านใน ผ้ายืดหยุ่นทนทานต่อทุกการเคลื่อนไหว",
+    "material": "คอตตอน 96%, สแปนเด็กซ์ 4%",
+    "sizes": [
+      "110",
+      "120",
+      "130",
+      "140",
+      "150"
+    ],
+    "colors": [
+      {
+        "name": "ดำ",
+        "hex": "#202020",
+        "image": "assets/images/k004_c1.png"
+      },
+      {
+        "name": "เบจ",
+        "hex": "#C9B699",
+        "image": "assets/images/k004_c2.png"
+      },
+      {
+        "name": "กรมท่า",
+        "hex": "#223047",
+        "image": "assets/images/k004_c3.png"
+      }
+    ],
+    "isFeatured": false,
+    "isPlaceholder": true
+  },
+  {
+    "id": "K005",
+    "name": "เสื้อแจ็คเก็ตฟลีซนุ่มอุ่นเด็ก",
+    "category": "เด็ก",
+    "price": 790,
+    "description": "แจ็คเก็ตผ้าฟลีซขนฟูนุ่ม น้ำหนักเบาแต่ให้ความอบอุ่นดี ซิปรูดง่ายพร้อมที่กันคาง",
+    "material": "โพลีเอสเตอร์รีไซเคิล 100%",
+    "sizes": [
+      "110",
+      "120",
+      "130",
+      "140",
+      "150"
+    ],
+    "colors": [
+      {
+        "name": "เบจ",
+        "hex": "#DFD3C0",
+        "image": "assets/images/k005_c1.png"
+      },
+      {
+        "name": "ชมพู",
+        "hex": "#DDA3AD",
+        "image": "assets/images/k005_c2.png"
+      },
+      {
+        "name": "ฟ้าอ่อน",
+        "hex": "#9BBCD8",
+        "image": "assets/images/k005_c3.png"
+      }
+    ],
+    "isFeatured": false,
+    "isPlaceholder": true
+  },
+  {
+    "id": "B001",
+    "name": "บอดี้สูทผ้าฝ้ายคอตตอนเมชเบบี้",
+    "category": "เบบี้",
+    "price": 290,
+    "description": "บอดี้สูทผ้าตาข่ายคอตตอนระบายอากาศดีเยี่ยม กระดุมแป๊กสีต่างกันช่วยให้ติดไม่ผิดช่อง อ่อนโยนต่อผิวทารก",
+    "material": "คอตตอน 100% (Cotton Mesh)",
+    "sizes": [
+      "60",
+      "70",
+      "80",
+      "90"
+    ],
+    "colors": [
+      {
+        "name": "ขาว",
+        "hex": "#FAF9F6",
+        "image": "assets/images/b001_c1.png"
+      },
+      {
+        "name": "ชมพู",
+        "hex": "#F0C6CF",
+        "image": "assets/images/b001_c2.png"
+      },
+      {
+        "name": "ฟ้าอ่อน",
+        "hex": "#BDD8EB",
+        "image": "assets/images/b001_c3.png"
+      }
+    ],
+    "isFeatured": true,
+    "isPlaceholder": true
+  },
+  {
+    "id": "B002",
+    "name": "เสื้อยืดคอตตอนสัมผัสนุ่มเบบี้",
+    "category": "เบบี้",
+    "price": 250,
+    "description": "เสื้อยืดเด็กเล็กคอขยายติดกระดุมไหล่ สวมใส่ง่ายไม่รัดศีรษะ เนื้อผ้าคอตตอนนุ่มพิเศษ",
+    "material": "คอตตอน 100%",
+    "sizes": [
+      "70",
+      "80",
+      "90",
+      "100"
+    ],
+    "colors": [
+      {
+        "name": "ขาว",
+        "hex": "#F4EFE6",
+        "image": "assets/images/b002_c1.png"
+      },
+      {
+        "name": "เหลือง",
+        "hex": "#F1DC99",
+        "image": "assets/images/b002_c2.png"
+      },
+      {
+        "name": "เขียวมะกอก",
+        "hex": "#B8D4BE",
+        "image": "assets/images/b002_c3.png"
+      }
+    ],
+    "isFeatured": false,
+    "isPlaceholder": true
+  },
+  {
+    "id": "B003",
+    "name": "กางเกงเลกกิ้งผ้าฝ้ายยืด 10 ส่วนเบบี้",
+    "category": "เบบี้",
+    "price": 290,
+    "description": "เลกกิ้งเด็กเล็กยอดนิยม ทรงหลวมพอดีช่วงผ้าอ้อม ยืดหยุ่นดี ช่วยให้เจ้าตัวเล็กคลานและเดินได้อย่างอิสระ",
+    "material": "คอตตอน 95%, สแปนเด็กซ์ 5%",
+    "sizes": [
+      "70",
+      "80",
+      "90",
+      "100"
+    ],
+    "colors": [
+      {
+        "name": "เทา",
+        "hex": "#8D9196",
+        "image": "assets/images/b003_c1.png"
+      },
+      {
+        "name": "กรมท่า",
+        "hex": "#27364F",
+        "image": "assets/images/b003_c2.png"
+      },
+      {
+        "name": "เบจ",
+        "hex": "#CBB99E",
+        "image": "assets/images/b003_c3.png"
+      }
+    ],
+    "isFeatured": false,
+    "isPlaceholder": true
+  },
+  {
+    "id": "B004",
+    "name": "ชุดหมีผ้าคอตตอนควิลท์เบบี้",
+    "category": "เบบี้",
+    "price": 490,
+    "description": "ชุดหมีผ้านวมบางนุ่มอุ่นสบาย กระดุมเปิดได้ตลอดตัว เปลี่ยนผ้าอ้อมได้สะดวกรวดเร็ว",
+    "material": "ด้านนอกคอตตอน 100%, ไส้โพลีเอสเตอร์ 100%",
+    "sizes": [
+      "60",
+      "70",
+      "80"
+    ],
+    "colors": [
+      {
+        "name": "เบจ",
+        "hex": "#E2D6C3",
+        "image": "assets/images/b004_c1.png"
+      },
+      {
+        "name": "ฟ้าอ่อน",
+        "hex": "#B4CFE4",
+        "image": "assets/images/b004_c2.png"
+      },
+      {
+        "name": "ชมพู",
+        "hex": "#ECC0C9",
+        "image": "assets/images/b004_c3.png"
+      }
+    ],
+    "isFeatured": false,
+    "isPlaceholder": true
+  },
+  {
+    "id": "B005",
+    "name": "เสื้อคาร์ดิแกนผ้าฝ้ายถักนุ่มเบบี้",
+    "category": "เบบี้",
+    "price": 390,
+    "description": "คาร์ดิแกนคลุมกันลมสำหรับเด็กเล็ก ผ้าคอตตอนถักละเอียดนุ่มมือ ป้ายชื่อเย็บด้านนอกไม่บาดผิว",
+    "material": "คอตตอน 100%",
+    "sizes": [
+      "70",
+      "80",
+      "90",
+      "100"
+    ],
+    "colors": [
+      {
+        "name": "ขาว",
+        "hex": "#F5F1E8",
+        "image": "assets/images/b005_c1.png"
+      },
+      {
+        "name": "ชมพู",
+        "hex": "#E8B8C2",
+        "image": "assets/images/b005_c2.png"
+      },
+      {
+        "name": "เทา",
+        "hex": "#C4C8CC",
+        "image": "assets/images/b005_c3.png"
+      }
+    ],
+    "isFeatured": false,
+    "isPlaceholder": true
+  }
+]
