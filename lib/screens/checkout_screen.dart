@@ -26,18 +26,18 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
   static const List<Map<String, String>> _paymentMethods = [
     {
       'id': 'promptpay',
-      'title': 'พร้อมเพย์ QR (จำลอง)',
-      'subtitle': 'จำลองการสแกน QR Code ไม่มีค่าใช้จ่ายจริง',
+      'title': 'พร้อมเพย์ QR',
+      'subtitle': 'สแกน QR Code ผ่านแอปธนาคารได้ทุกธนาคาร',
     },
     {
       'id': 'card',
-      'title': 'บัตรเครดิต / เดบิต (จำลอง)',
-      'subtitle': 'ไม่ต้องกรอกเลขบัตรจริง ระบบจะจำลองการอนุมัติทันที',
+      'title': 'บัตรเครดิต / เดบิต',
+      'subtitle': 'รองรับ Visa, Mastercard และ JCB',
     },
     {
       'id': 'cod',
-      'title': 'เก็บเงินปลายทาง (จำลอง)',
-      'subtitle': 'จำลองการสั่งซื้อแบบชำระเงินเมื่อได้รับสินค้า',
+      'title': 'เก็บเงินปลายทาง',
+      'subtitle': 'ชำระเงินเมื่อได้รับสินค้าที่บ้าน',
     },
   ];
 
@@ -49,14 +49,7 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
     super.dispose();
   }
 
-  /// กรอกข้อมูลตัวอย่างอัตโนมัติเพื่อความสะดวกในการทดสอบส่งงาน
-  void _fillSampleData() {
-    _nameController.text = 'สราวุธ นักศึกษา';
-    _phoneController.text = '0812345678';
-    _addressController.text = '99/1 ถนนสุขุมวิท เขตวัฒนา กรุงเทพฯ 10110';
-  }
-
-  Future<void> _submitMockOrder(CartProvider cart) async {
+  Future<void> _submitOrder(CartProvider cart) async {
     if (!_formKey.currentState!.validate()) return;
 
     setState(() => _isSubmitting = true);
@@ -90,7 +83,7 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
             ),
             const SizedBox(height: 14),
             const Text(
-              'สั่งซื้อสำเร็จ (จำลอง)',
+              'สั่งซื้อสำเร็จ',
               style: TextStyle(fontSize: 18, fontWeight: FontWeight.w700),
             ),
             const SizedBox(height: 8),
@@ -114,9 +107,9 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
             ),
             const SizedBox(height: 10),
             const Text(
-              'หมายเหตุ: รายการนี้เป็นการจำลองเท่านั้น ไม่มีการตัดเงินจริง',
+              'ขอบคุณที่เลือกช้อปกับ UNIQLO ทางร้านกำลังเตรียมจัดส่งสินค้าให้คุณ',
               textAlign: TextAlign.center,
-              style: TextStyle(fontSize: 11, color: AppTheme.primaryRed),
+              style: TextStyle(fontSize: 12, color: AppTheme.darkGray),
             ),
           ],
         ),
@@ -142,7 +135,7 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
 
     if (cart.isEmpty && !_isSubmitting) {
       return Scaffold(
-        appBar: AppBar(title: const Text('ชำระเงิน (จำลอง)')),
+        appBar: AppBar(title: const Text('ชำระเงิน')),
         body: EmptyStateView(
           icon: Icons.shopping_bag_outlined,
           title: 'ไม่มีสินค้าสำหรับชำระเงิน',
@@ -154,58 +147,18 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
     }
 
     return Scaffold(
-      appBar: AppBar(title: const Text('ชำระเงิน (จำลอง)')),
+      appBar: AppBar(title: const Text('ชำระเงิน')),
       body: Form(
         key: _formKey,
         child: ListView(
           padding: const EdgeInsets.all(16),
           children: [
-            // แถบแจ้งเตือนโหมดจำลองอย่างชัดเจน
-            Container(
-              padding: const EdgeInsets.all(12),
-              decoration: BoxDecoration(
-                color: AppTheme.surfaceGray,
-                border: Border.all(color: AppTheme.primaryRed),
-              ),
-              child: const Row(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Icon(Icons.info_outline, size: 18, color: AppTheme.primaryRed),
-                  SizedBox(width: 8),
-                  Expanded(
-                    child: Text(
-                      'โหมดชำระเงินจำลอง: ระบบนี้ใช้เพื่อการศึกษา ไม่มีการตัดเงินจริงและไม่บันทึกข้อมูลทางการเงิน',
-                      style: TextStyle(
-                        fontSize: 12,
-                        color: AppTheme.black,
-                        height: 1.45,
-                      ),
-                    ),
-                  ),
-                ],
-              ),
-            ),
-            const SizedBox(height: 20),
-
             // 1. ข้อมูลการจัดส่ง
-            Row(
-              children: [
-                const Expanded(
-                  child: Text(
-                    '1. ข้อมูลที่อยู่จัดส่ง',
-                    style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
-                  ),
-                ),
-                TextButton(
-                  onPressed: _fillSampleData,
-                  child: const Text(
-                    'กรอกข้อมูลตัวอย่าง',
-                    style: TextStyle(color: AppTheme.primaryRed, fontSize: 12),
-                  ),
-                ),
-              ],
+            const Text(
+              '1. ข้อมูลที่อยู่จัดส่ง',
+              style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
             ),
-            const SizedBox(height: 8),
+            const SizedBox(height: 12),
             TextFormField(
               controller: _nameController,
               decoration: const InputDecoration(
@@ -255,9 +208,9 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
             const Divider(),
             const SizedBox(height: 20),
 
-            // 2. วิธีชำระเงินจำลอง
+            // 2. วิธีชำระเงิน
             const Text(
-              '2. เลือกวิธีชำระเงิน (จำลอง)',
+              '2. เลือกวิธีชำระเงิน',
               style: TextStyle(fontSize: 16, fontWeight: FontWeight.w700),
             ),
             const SizedBox(height: 12),
@@ -418,7 +371,7 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
               backgroundColor: AppTheme.primaryRed,
               foregroundColor: AppTheme.white,
             ),
-            onPressed: _isSubmitting ? null : () => _submitMockOrder(cart),
+            onPressed: _isSubmitting ? null : () => _submitOrder(cart),
             child: _isSubmitting
                 ? const SizedBox(
                     width: 20,

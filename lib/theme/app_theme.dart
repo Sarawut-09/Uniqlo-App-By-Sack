@@ -153,6 +153,15 @@ class AppTheme {
           borderRadius: BorderRadius.zero,
           borderSide: BorderSide(color: primaryRed),
         ),
+        labelStyle: GoogleFonts.notoSansThai(
+          fontSize: 14,
+          color: darkGray,
+        ),
+        floatingLabelStyle: GoogleFonts.notoSansThai(
+          fontSize: 13,
+          fontWeight: FontWeight.w600,
+          color: black,
+        ),
         hintStyle: GoogleFonts.notoSansThai(
           fontSize: 14,
           color: mutedGray,

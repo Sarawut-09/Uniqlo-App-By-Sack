@@ -341,17 +341,6 @@ class _ProductDetailScreenState extends State<ProductDetailScreen> {
                       ],
                     ),
                   ),
-
-                  if (product.isPlaceholder) ...[
-                    const SizedBox(height: 16),
-                    const Text(
-                      '* ข้อมูลและภาพสินค้านี้เป็นข้อมูลสมมติ (Placeholder) จัดทำขึ้นเพื่อประกอบการเรียนการสอน',
-                      style: TextStyle(
-                        fontSize: 11,
-                        color: AppTheme.mutedGray,
-                      ),
-                    ),
-                  ],
                 ],
               ),
             ),

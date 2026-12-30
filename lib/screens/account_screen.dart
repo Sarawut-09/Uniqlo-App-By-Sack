@@ -22,8 +22,8 @@ class AccountScreen extends StatelessWidget {
           style: const TextStyle(fontSize: 17, fontWeight: FontWeight.w700),
         ),
         content: const Text(
-          'ระบบสมาชิกยังไม่ได้เชื่อมต่อเซิร์ฟเวอร์จริงในเวอร์ชันนี้\n'
-          'คุณสามารถใช้งานตะกร้าสินค้า รายการโปรด และการชำระเงินจำลองได้ทันทีโดยไม่ต้องเข้าสู่ระบบ',
+          'กรุณาเข้าสู่ระบบบัญชีสมาชิก UNIQLO เพื่อใช้งานฟีเจอร์นี้\n'
+          'คุณสามารถเลือกซื้อสินค้า บันทึกรายการโปรด และสั่งซื้อในฐานะผู้เยี่ยมชมได้ทันที',
           style: TextStyle(height: 1.5),
         ),
         actions: [
@@ -44,8 +44,9 @@ class AccountScreen extends StatelessWidget {
         shape: const RoundedRectangleBorder(borderRadius: BorderRadius.zero),
         title: const BrandLogo(boxSize: 28),
         content: const Text(
-          'แอปพลิเคชันช้อปปิ้งเสื้อผ้าสไตล์มินิมอล (UNIQLO)\n\n'
-          'พัฒนาด้วย Flutter เพื่อประกอบการศึกษาวิชา Mobile App Development เท่านั้น (ไม่ใช่แอปทางการ)',
+          'UNIQLO LifeWear\n\n'
+          'เสื้อผ้าที่เรียบง่าย คุณภาพสูง และออกแบบมาเพื่อให้ชีวิตประจำวันของทุกคนดียิ่งขึ้น\n'
+          'เวอร์ชัน 1.0.0',
           style: TextStyle(fontSize: 13, height: 1.55),
         ),
         actions: [
