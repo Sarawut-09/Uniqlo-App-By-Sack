@@ -1,7 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:google_fonts/google_fonts.dart';
 
-/// ธีมหลักของแอป SACKWEAR (สไตล์มินิมอลแบบ Uniqlo)
+/// ธีมหลักของแอป UNIQLO (สไตล์มินิมอล)
 /// รวมสี ฟอนต์ สไตล์ปุ่ม และเส้นคั่นไว้ที่เดียวเพื่อให้ทุกหน้าจอเหมือนกัน
 class AppTheme {
   // ชุดสีหลักของแบรนด์

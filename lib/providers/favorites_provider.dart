@@ -3,7 +3,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 /// Provider จัดการรายการโปรด และบันทึกลงเครื่องด้วย SharedPreferences
 class FavoritesProvider extends ChangeNotifier {
-  static const String _storageKey = 'sackwear_favorite_ids';
+  static const String _storageKey = 'uniqlo_favorite_ids';
 
   final Set<String> _favoriteIds = {};
   bool _isLoaded = false;

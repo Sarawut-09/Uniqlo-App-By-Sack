@@ -6,7 +6,7 @@ import '../models/product.dart';
 
 /// Provider จัดการตะกร้าสินค้า และบันทึกข้อมูลลงเครื่องด้วย SharedPreferences
 class CartProvider extends ChangeNotifier {
-  static const String _storageKey = 'sackwear_cart_items';
+  static const String _storageKey = 'uniqlo_cart_items';
 
   /// ยอดขั้นต่ำสำหรับส่งฟรี (บาท)
   static const int freeShippingThreshold = 1500;

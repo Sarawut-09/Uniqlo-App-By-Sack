@@ -67,7 +67,7 @@ class _CheckoutScreenState extends State<CheckoutScreen> {
     final itemCount = cart.totalItemCount;
     final recipient = _nameController.text.trim();
     final orderNumber =
-        'SW-${DateTime.now().millisecondsSinceEpoch.toString().substring(7)}';
+        'UQ-${DateTime.now().millisecondsSinceEpoch.toString().substring(7)}';
 
     await cart.clearCart();
     if (!mounted) return;

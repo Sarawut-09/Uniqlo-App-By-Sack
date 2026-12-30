@@ -1,7 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import '../theme/app_theme.dart';
 
-/// โลโก้ข้อความของแบรนด์ SACKWEAR (กล่องสี่เหลี่ยมสีแดงสไตล์มินิมอล)
+/// โลโก้ข้อความของแบรนด์ UNIQLO (กล่องสี่เหลี่ยมสีแดงสไตล์มินิมอล)
 class BrandLogo extends StatelessWidget {
   final bool showWordmark;
   final double boxSize;
@@ -27,14 +27,14 @@ class BrandLogo extends StatelessWidget {
             child: Padding(
               padding: const EdgeInsets.all(3),
               child: Text(
-                'SACK\nWEAR',
+                'UNI\nQLO',
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   color: AppTheme.white,
-                  fontSize: boxSize * 0.27,
+                  fontSize: boxSize * 0.30,
                   fontWeight: FontWeight.w800,
-                  height: 1.05,
-                  letterSpacing: 0.6,
+                  height: 1.02,
+                  letterSpacing: 0.8,
                 ),
               ),
             ),
@@ -43,12 +43,12 @@ class BrandLogo extends StatelessWidget {
         if (showWordmark) ...[
           const SizedBox(width: 10),
           const Text(
-            'SACKWEAR',
+            'UNIQLO',
             style: TextStyle(
               color: AppTheme.black,
-              fontSize: 17,
+              fontSize: 18,
               fontWeight: FontWeight.w800,
-              letterSpacing: 1.8,
+              letterSpacing: 2.2,
             ),
           ),
         ],

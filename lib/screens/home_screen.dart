@@ -23,17 +23,17 @@ class _HomeScreenState extends State<HomeScreen> {
 
   static const List<Map<String, String>> _banners = [
     {
-      'image': 'assets/images/banner_1.png',
-      'label': 'คอลเลกชันใหม่ LifeWear 2026',
+      'image': 'assets/images/banner_1.jpg',
+      'label': 'UNIQLO LifeWear Collection 2026',
       'category': 'ผู้หญิง',
     },
     {
-      'image': 'assets/images/banner_2.png',
+      'image': 'assets/images/banner_2.jpg',
       'label': 'AIRism เย็นสบาย ระบายอากาศดีเยี่ยม',
       'category': 'ผู้ชาย',
     },
     {
-      'image': 'assets/images/banner_3.png',
+      'image': 'assets/images/banner_3.jpg',
       'label': 'เสื้อผ้าเด็กและเบบี้ ผ้าฝ้ายสัมผัสนุ่ม',
       'category': 'เด็ก',
     },

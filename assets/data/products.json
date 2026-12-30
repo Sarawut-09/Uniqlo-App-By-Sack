@@ -17,21 +17,21 @@
       {
         "name": "ขาว",
         "hex": "#F8F8F6",
-        "image": "assets/images/w001_c1.png"
+        "image": "assets/images/w001_c1.jpg"
       },
       {
         "name": "ดำ",
         "hex": "#1E1E1E",
-        "image": "assets/images/w001_c2.png"
+        "image": "assets/images/w001_c2.jpg"
       },
       {
-        "name": "เบจ",
-        "hex": "#D6C7B2",
-        "image": "assets/images/w001_c3.png"
+        "name": "เทา",
+        "hex": "#9EA3A8",
+        "image": "assets/images/w001_c3.jpg"
       }
     ],
     "isFeatured": true,
-    "isPlaceholder": true
+    "isPlaceholder": false
   },
   {
     "id": "W002",
@@ -51,21 +51,21 @@
       {
         "name": "ขาว",
         "hex": "#F5F2EB",
-        "image": "assets/images/w002_c1.png"
+        "image": "assets/images/w002_c1.jpg"
       },
       {
         "name": "ฟ้าอ่อน",
-        "hex": "#B9D2E6",
-        "image": "assets/images/w002_c2.png"
+        "hex": "#A8C7E2",
+        "image": "assets/images/w002_c2.jpg"
       },
       {
-        "name": "เขียวมะกอก",
-        "hex": "#6B7A5A",
-        "image": "assets/images/w002_c3.png"
+        "name": "เบจ",
+        "hex": "#CBB59B",
+        "image": "assets/images/w002_c3.jpg"
       }
     ],
     "isFeatured": false,
-    "isPlaceholder": true
+    "isPlaceholder": false
   },
   {
     "id": "W003",
@@ -82,23 +82,23 @@
     ],
     "colors": [
       {
-        "name": "กรมท่า",
-        "hex": "#1F2B44",
-        "image": "assets/images/w003_c1.png"
-      },
-      {
-        "name": "แดง",
-        "hex": "#8C2434",
-        "image": "assets/images/w003_c2.png"
+        "name": "เหลือง",
+        "hex": "#E3B64B",
+        "image": "assets/images/w003_c1.jpg"
       },
       {
         "name": "เทา",
-        "hex": "#C5C7C9",
-        "image": "assets/images/w003_c3.png"
+        "hex": "#8E9297",
+        "image": "assets/images/w003_c2.jpg"
+      },
+      {
+        "name": "แดง",
+        "hex": "#B82832",
+        "image": "assets/images/w003_c3.jpg"
       }
     ],
     "isFeatured": false,
-    "isPlaceholder": true
+    "isPlaceholder": false
   },
   {
     "id": "W004",
@@ -116,30 +116,30 @@
     ],
     "colors": [
       {
-        "name": "ดำ",
-        "hex": "#1C1C1C",
-        "image": "assets/images/w004_c1.png"
-      },
-      {
         "name": "เบจ",
-        "hex": "#CBB99F",
-        "image": "assets/images/w004_c2.png"
+        "hex": "#D1C1A9",
+        "image": "assets/images/w004_c1.jpg"
       },
       {
-        "name": "เทา",
-        "hex": "#4F5256",
-        "image": "assets/images/w004_c3.png"
+        "name": "เขียวมะกอก",
+        "hex": "#7C9076",
+        "image": "assets/images/w004_c2.jpg"
+      },
+      {
+        "name": "เหลือง",
+        "hex": "#D4A53B",
+        "image": "assets/images/w004_c3.jpg"
       }
     ],
     "isFeatured": true,
-    "isPlaceholder": true
+    "isPlaceholder": false
   },
   {
     "id": "W005",
-    "name": "ชุดเดรสผ้าฝ้ายแขนกุดทรงเอ",
+    "name": "ชุดเดรสผ้าฝ้ายทรงเอ",
     "category": "ผู้หญิง",
     "price": 1490,
-    "description": "ชุดเดรสยาวทรงเอพริ้วสวย พร้อมกระเป๋าข้างใช้งานได้จริง ผ้าฝ้ายเนื้อละเอียดใส่สบายไม่ร้อน",
+    "description": "ชุดเดรสทรงเอพริ้วสวย พร้อมกระเป๋าข้างใช้งานได้จริง ผ้าฝ้ายเนื้อละเอียดใส่สบายไม่ร้อน",
     "material": "คอตตอน 100%",
     "sizes": [
       "XS",
@@ -149,23 +149,23 @@
     ],
     "colors": [
       {
-        "name": "เขียวมะกอก",
-        "hex": "#5E6B52",
-        "image": "assets/images/w005_c1.png"
+        "name": "ขาว",
+        "hex": "#F6F5F0",
+        "image": "assets/images/w005_c1.jpg"
       },
       {
-        "name": "ดำ",
-        "hex": "#1A1A1A",
-        "image": "assets/images/w005_c2.png"
+        "name": "เบจ",
+        "hex": "#C9B79C",
+        "image": "assets/images/w005_c2.jpg"
       },
       {
-        "name": "กรมท่า",
-        "hex": "#22304A",
-        "image": "assets/images/w005_c3.png"
+        "name": "แดง",
+        "hex": "#B85D43",
+        "image": "assets/images/w005_c3.jpg"
       }
     ],
     "isFeatured": false,
-    "isPlaceholder": true
+    "isPlaceholder": false
   },
   {
     "id": "M001",
@@ -184,21 +184,21 @@
       {
         "name": "ขาว",
         "hex": "#F7F7F7",
-        "image": "assets/images/m001_c1.png"
+        "image": "assets/images/m001_c1.jpg"
       },
       {
         "name": "ดำ",
         "hex": "#1B1B1B",
-        "image": "assets/images/m001_c2.png"
+        "image": "assets/images/m001_c2.jpg"
       },
       {
         "name": "กรมท่า",
-        "hex": "#1D2940",
-        "image": "assets/images/m001_c3.png"
+        "hex": "#1D3557",
+        "image": "assets/images/m001_c3.jpg"
       }
     ],
     "isFeatured": true,
-    "isPlaceholder": true
+    "isPlaceholder": false
   },
   {
     "id": "M002",
@@ -215,23 +215,23 @@
     ],
     "colors": [
       {
-        "name": "ขาว",
-        "hex": "#F6F6F4",
-        "image": "assets/images/m002_c1.png"
+        "name": "ฟ้าอ่อน",
+        "hex": "#9BBCE0",
+        "image": "assets/images/m002_c1.jpg"
       },
       {
-        "name": "ฟ้าอ่อน",
-        "hex": "#A8C7E2",
-        "image": "assets/images/m002_c2.png"
+        "name": "ขาว",
+        "hex": "#F6F6F4",
+        "image": "assets/images/m002_c2.jpg"
       },
       {
         "name": "เทา",
-        "hex": "#9EA3A8",
-        "image": "assets/images/m002_c3.png"
+        "hex": "#686C70",
+        "image": "assets/images/m002_c3.jpg"
       }
     ],
     "isFeatured": false,
-    "isPlaceholder": true
+    "isPlaceholder": false
   },
   {
     "id": "M003",
@@ -250,21 +250,21 @@
       {
         "name": "เทา",
         "hex": "#8C9095",
-        "image": "assets/images/m003_c1.png"
+        "image": "assets/images/m003_c1.jpg"
       },
       {
         "name": "ดำ",
         "hex": "#1C1C1E",
-        "image": "assets/images/m003_c2.png"
+        "image": "assets/images/m003_c2.jpg"
       },
       {
-        "name": "เขียวมะกอก",
-        "hex": "#53604B",
-        "image": "assets/images/m003_c3.png"
+        "name": "ขาว",
+        "hex": "#F4F4F2",
+        "image": "assets/images/m003_c3.jpg"
       }
     ],
     "isFeatured": false,
-    "isPlaceholder": true
+    "isPlaceholder": false
   },
   {
     "id": "M004",
@@ -283,21 +283,21 @@
       {
         "name": "เบจ",
         "hex": "#C7B08E",
-        "image": "assets/images/m004_c1.png"
+        "image": "assets/images/m004_c1.jpg"
       },
       {
-        "name": "กรมท่า",
-        "hex": "#1E2B42",
-        "image": "assets/images/m004_c2.png"
+        "name": "น้ำตาล",
+        "hex": "#7C5C42",
+        "image": "assets/images/m004_c2.jpg"
       },
       {
-        "name": "เขียวมะกอก",
-        "hex": "#5A634C",
-        "image": "assets/images/m004_c3.png"
+        "name": "ดำ",
+        "hex": "#1E1E1E",
+        "image": "assets/images/m004_c3.jpg"
       }
     ],
     "isFeatured": false,
-    "isPlaceholder": true
+    "isPlaceholder": false
   },
   {
     "id": "M005",
@@ -314,23 +314,23 @@
     ],
     "colors": [
       {
+        "name": "เขียวมะกอก",
+        "hex": "#4F5D47",
+        "image": "assets/images/m005_c1.jpg"
+      },
+      {
         "name": "ดำ",
         "hex": "#1E1E1E",
-        "image": "assets/images/m005_c1.png"
+        "image": "assets/images/m005_c2.jpg"
       },
       {
         "name": "เทา",
-        "hex": "#BFC4C8",
-        "image": "assets/images/m005_c2.png"
-      },
-      {
-        "name": "แดง",
-        "hex": "#C8232C",
-        "image": "assets/images/m005_c3.png"
+        "hex": "#9BA0A5",
+        "image": "assets/images/m005_c3.jpg"
       }
     ],
     "isFeatured": true,
-    "isPlaceholder": true
+    "isPlaceholder": false
   },
   {
     "id": "K001",
@@ -350,28 +350,28 @@
       {
         "name": "ขาว",
         "hex": "#F7F7F7",
-        "image": "assets/images/k001_c1.png"
+        "image": "assets/images/k001_c1.jpg"
+      },
+      {
+        "name": "ดำ",
+        "hex": "#222222",
+        "image": "assets/images/k001_c2.jpg"
       },
       {
         "name": "ฟ้าอ่อน",
-        "hex": "#3B82B8",
-        "image": "assets/images/k001_c2.png"
-      },
-      {
-        "name": "แดง",
-        "hex": "#D42A34",
-        "image": "assets/images/k001_c3.png"
+        "hex": "#7BAFD4",
+        "image": "assets/images/k001_c3.jpg"
       }
     ],
     "isFeatured": true,
-    "isPlaceholder": true
+    "isPlaceholder": false
   },
   {
     "id": "K002",
     "name": "เสื้อฮู้ดผ้าฝ้ายแขนยาวเด็ก",
     "category": "เด็ก",
     "price": 590,
-    "description": "เสื้อฮู้ดผ้านุ่มสำหรับเด็ก ไม่มีเชือกที่คอเพื่อความปลอดภัย สวมใส่ง่าย อบอุ่นพอดี",
+    "description": "เสื้อฮู้ดผ้านุ่มสำหรับเด็ก ออกแบบให้สวมใส่ง่าย อบอุ่นพอดี เหมาะกับวันอากาศเย็น",
     "material": "คอตตอน 80%, โพลีเอสเตอร์ 20%",
     "sizes": [
       "110",
@@ -384,21 +384,21 @@
       {
         "name": "เทา",
         "hex": "#9DA1A6",
-        "image": "assets/images/k002_c1.png"
+        "image": "assets/images/k002_c1.jpg"
       },
       {
-        "name": "กรมท่า",
-        "hex": "#23334F",
-        "image": "assets/images/k002_c2.png"
+        "name": "น้ำตาล",
+        "hex": "#85654D",
+        "image": "assets/images/k002_c2.jpg"
       },
       {
-        "name": "เหลือง",
-        "hex": "#D9A438",
-        "image": "assets/images/k002_c3.png"
+        "name": "ขาว",
+        "hex": "#F5F5F5",
+        "image": "assets/images/k002_c3.jpg"
       }
     ],
     "isFeatured": false,
-    "isPlaceholder": true
+    "isPlaceholder": false
   },
   {
     "id": "K003",
@@ -415,30 +415,30 @@
     ],
     "colors": [
       {
-        "name": "เขียวมะกอก",
-        "hex": "#5F6F54",
-        "image": "assets/images/k003_c1.png"
-      },
-      {
-        "name": "กรมท่า",
-        "hex": "#24334C",
-        "image": "assets/images/k003_c2.png"
-      },
-      {
         "name": "แดง",
         "hex": "#B8323A",
-        "image": "assets/images/k003_c3.png"
+        "image": "assets/images/k003_c1.jpg"
+      },
+      {
+        "name": "เทา",
+        "hex": "#8C9095",
+        "image": "assets/images/k003_c2.jpg"
+      },
+      {
+        "name": "ดำ",
+        "hex": "#262626",
+        "image": "assets/images/k003_c3.jpg"
       }
     ],
     "isFeatured": false,
-    "isPlaceholder": true
+    "isPlaceholder": false
   },
   {
     "id": "K004",
     "name": "กางเกงจ็อกเกอร์เอวยางยืดเด็ก",
     "category": "เด็ก",
     "price": 490,
-    "description": "กางเกงเอวยางยืดสวมใส่ง่าย มีแถบปรับขนาดเอวด้านใน ผ้ายืดหยุ่นทนทานต่อทุกการเคลื่อนไหว",
+    "description": "กางเกงเอวยางยืดสวมใส่ง่าย มีเชือกปรับขนาดเอว ผ้ายืดหยุ่นทนทานต่อทุกการเคลื่อนไหว",
     "material": "คอตตอน 96%, สแปนเด็กซ์ 4%",
     "sizes": [
       "110",
@@ -449,23 +449,23 @@
     ],
     "colors": [
       {
+        "name": "ชมพู",
+        "hex": "#DDA3AD",
+        "image": "assets/images/k004_c1.jpg"
+      },
+      {
+        "name": "เทา",
+        "hex": "#7B7F84",
+        "image": "assets/images/k004_c2.jpg"
+      },
+      {
         "name": "ดำ",
         "hex": "#202020",
-        "image": "assets/images/k004_c1.png"
-      },
-      {
-        "name": "เบจ",
-        "hex": "#C9B699",
-        "image": "assets/images/k004_c2.png"
-      },
-      {
-        "name": "กรมท่า",
-        "hex": "#223047",
-        "image": "assets/images/k004_c3.png"
+        "image": "assets/images/k004_c3.jpg"
       }
     ],
     "isFeatured": false,
-    "isPlaceholder": true
+    "isPlaceholder": false
   },
   {
     "id": "K005",
@@ -484,29 +484,29 @@
     "colors": [
       {
         "name": "เบจ",
-        "hex": "#DFD3C0",
-        "image": "assets/images/k005_c1.png"
+        "hex": "#D8C8B2",
+        "image": "assets/images/k005_c1.jpg"
       },
       {
-        "name": "ชมพู",
-        "hex": "#DDA3AD",
-        "image": "assets/images/k005_c2.png"
+        "name": "เขียวมะกอก",
+        "hex": "#4E6A52",
+        "image": "assets/images/k005_c2.jpg"
       },
       {
-        "name": "ฟ้าอ่อน",
-        "hex": "#9BBCD8",
-        "image": "assets/images/k005_c3.png"
+        "name": "แดง",
+        "hex": "#D95A2B",
+        "image": "assets/images/k005_c3.jpg"
       }
     ],
     "isFeatured": false,
-    "isPlaceholder": true
+    "isPlaceholder": false
   },
   {
     "id": "B001",
     "name": "บอดี้สูทผ้าฝ้ายคอตตอนเมชเบบี้",
     "category": "เบบี้",
     "price": 290,
-    "description": "บอดี้สูทผ้าตาข่ายคอตตอนระบายอากาศดีเยี่ยม กระดุมแป๊กสีต่างกันช่วยให้ติดไม่ผิดช่อง อ่อนโยนต่อผิวทารก",
+    "description": "บอดี้สูทผ้าตาข่ายคอตตอนระบายอากาศดีเยี่ยม กระดุมแป๊กติดง่าย อ่อนโยนต่อผิวทารก",
     "material": "คอตตอน 100% (Cotton Mesh)",
     "sizes": [
       "60",
@@ -516,23 +516,23 @@
     ],
     "colors": [
       {
-        "name": "ขาว",
-        "hex": "#FAF9F6",
-        "image": "assets/images/b001_c1.png"
+        "name": "ฟ้าอ่อน",
+        "hex": "#BDD8EB",
+        "image": "assets/images/b001_c1.jpg"
       },
       {
         "name": "ชมพู",
         "hex": "#F0C6CF",
-        "image": "assets/images/b001_c2.png"
+        "image": "assets/images/b001_c2.jpg"
       },
       {
-        "name": "ฟ้าอ่อน",
-        "hex": "#BDD8EB",
-        "image": "assets/images/b001_c3.png"
+        "name": "แดง",
+        "hex": "#C83A3A",
+        "image": "assets/images/b001_c3.jpg"
       }
     ],
     "isFeatured": true,
-    "isPlaceholder": true
+    "isPlaceholder": false
   },
   {
     "id": "B002",
@@ -550,22 +550,22 @@
     "colors": [
       {
         "name": "ขาว",
-        "hex": "#F4EFE6",
-        "image": "assets/images/b002_c1.png"
+        "hex": "#F6F3EC",
+        "image": "assets/images/b002_c1.jpg"
       },
       {
-        "name": "เหลือง",
-        "hex": "#F1DC99",
-        "image": "assets/images/b002_c2.png"
+        "name": "เบจ",
+        "hex": "#DFD3C0",
+        "image": "assets/images/b002_c2.jpg"
       },
       {
-        "name": "เขียวมะกอก",
-        "hex": "#B8D4BE",
-        "image": "assets/images/b002_c3.png"
+        "name": "เทา",
+        "hex": "#B5B9BD",
+        "image": "assets/images/b002_c3.jpg"
       }
     ],
     "isFeatured": false,
-    "isPlaceholder": true
+    "isPlaceholder": false
   },
   {
     "id": "B003",
@@ -582,23 +582,23 @@
     ],
     "colors": [
       {
-        "name": "เทา",
-        "hex": "#8D9196",
-        "image": "assets/images/b003_c1.png"
-      },
-      {
-        "name": "กรมท่า",
-        "hex": "#27364F",
-        "image": "assets/images/b003_c2.png"
-      },
-      {
         "name": "เบจ",
-        "hex": "#CBB99E",
-        "image": "assets/images/b003_c3.png"
+        "hex": "#D6C6B0",
+        "image": "assets/images/b003_c1.jpg"
+      },
+      {
+        "name": "ขาว",
+        "hex": "#F5F3EE",
+        "image": "assets/images/b003_c2.jpg"
+      },
+      {
+        "name": "ฟ้าอ่อน",
+        "hex": "#A9C7DE",
+        "image": "assets/images/b003_c3.jpg"
       }
     ],
     "isFeatured": false,
-    "isPlaceholder": true
+    "isPlaceholder": false
   },
   {
     "id": "B004",
@@ -614,23 +614,23 @@
     ],
     "colors": [
       {
-        "name": "เบจ",
-        "hex": "#E2D6C3",
-        "image": "assets/images/b004_c1.png"
+        "name": "เทา",
+        "hex": "#8D9196",
+        "image": "assets/images/b004_c1.jpg"
       },
       {
-        "name": "ฟ้าอ่อน",
-        "hex": "#B4CFE4",
-        "image": "assets/images/b004_c2.png"
+        "name": "ขาว",
+        "hex": "#F7F5F0",
+        "image": "assets/images/b004_c2.jpg"
       },
       {
         "name": "ชมพู",
         "hex": "#ECC0C9",
-        "image": "assets/images/b004_c3.png"
+        "image": "assets/images/b004_c3.jpg"
       }
     ],
     "isFeatured": false,
-    "isPlaceholder": true
+    "isPlaceholder": false
   },
   {
     "id": "B005",
@@ -649,20 +649,20 @@
       {
         "name": "ขาว",
         "hex": "#F5F1E8",
-        "image": "assets/images/b005_c1.png"
+        "image": "assets/images/b005_c1.jpg"
       },
       {
-        "name": "ชมพู",
-        "hex": "#E8B8C2",
-        "image": "assets/images/b005_c2.png"
+        "name": "เบจ",
+        "hex": "#D8C8B4",
+        "image": "assets/images/b005_c2.jpg"
       },
       {
-        "name": "เทา",
-        "hex": "#C4C8CC",
-        "image": "assets/images/b005_c3.png"
+        "name": "น้ำตาล",
+        "hex": "#8F6A4E",
+        "image": "assets/images/b005_c3.jpg"
       }
     ],
     "isFeatured": false,
-    "isPlaceholder": true
+    "isPlaceholder": false
   }
 ]

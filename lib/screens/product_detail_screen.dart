@@ -121,7 +121,7 @@ class _ProductDetailScreenState extends State<ProductDetailScreen> {
                   child: Image.asset(
                     currentColor.image,
                     key: ValueKey(currentColor.image),
-                    fit: BoxFit.contain,
+                    fit: BoxFit.cover,
                     errorBuilder: (_, _, _) => const Center(
                       child: Icon(
                         Icons.image_not_supported_outlined,

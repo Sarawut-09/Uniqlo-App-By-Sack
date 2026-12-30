@@ -44,9 +44,9 @@ class AccountScreen extends StatelessWidget {
         shape: const RoundedRectangleBorder(borderRadius: BorderRadius.zero),
         title: const BrandLogo(boxSize: 28),
         content: const Text(
-          'แอปพลิเคชันช้อปปิ้งเสื้อผ้าสไตล์มินิมอล (SACKWEAR)\n\n'
+          'แอปพลิเคชันช้อปปิ้งเสื้อผ้าสไตล์มินิมอล (UNIQLO)\n\n'
           'พัฒนาด้วย Flutter เพื่อประกอบการศึกษาวิชา Mobile App Development\n'
-          'สินค้าทั้ง 20 ชิ้นและรูปภาพประกอบเป็นข้อมูลสมมติ (Placeholder) ที่สร้างขึ้นเองทั้งหมด',
+          'ภาพถ่ายเสื้อผ้าประกอบจากคลังภาพฟรี Unsplash (Free License)',
           style: TextStyle(fontSize: 13, height: 1.55),
         ),
         actions: [
@@ -87,7 +87,7 @@ class AccountScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: 8),
                 const Text(
-                  'เข้าสู่ระบบสมาชิก SACKWEAR เพื่อตรวจสอบประวัติการสั่งซื้อ รับคูปองส่วนลด และซิงค์ข้อมูลข้ามอุปกรณ์',
+                  'เข้าสู่ระบบสมาชิก UNIQLO เพื่อตรวจสอบประวัติการสั่งซื้อ รับคูปองส่วนลด และซิงค์ข้อมูลข้ามอุปกรณ์',
                   style: TextStyle(
                     fontSize: 14,
                     color: AppTheme.mutedGray,
@@ -139,7 +139,7 @@ class AccountScreen extends StatelessWidget {
           const Divider(),
           _AccountMenuItem(
             icon: Icons.info_outline,
-            title: 'เกี่ยวกับแอป SACKWEAR',
+            title: 'เกี่ยวกับแอป UNIQLO',
             onTap: () => _showAboutDialog(context),
           ),
           const Divider(),

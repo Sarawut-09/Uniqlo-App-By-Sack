@@ -9,13 +9,13 @@ import 'theme/app_theme.dart';
 
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
-  runApp(const SackwearApp());
+  runApp(const UniqloApp());
 }
 
-/// จุดเริ่มต้นของแอป SACKWEAR
+/// จุดเริ่มต้นของแอป UNIQLO
 /// เชื่อม Provider ทั้ง 3 ตัว (สินค้า, ตะกร้า, รายการโปรด) ไว้ระดับบนสุดของแอป
-class SackwearApp extends StatelessWidget {
-  const SackwearApp({super.key});
+class UniqloApp extends StatelessWidget {
+  const UniqloApp({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -34,7 +34,7 @@ class SackwearApp extends StatelessWidget {
         ),
       ],
       child: MaterialApp.router(
-        title: 'SACKWEAR',
+        title: 'UNIQLO',
         debugShowCheckedModeBanner: false,
         theme: AppTheme.lightTheme,
         routerConfig: appRouter,
